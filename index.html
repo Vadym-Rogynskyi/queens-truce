@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Queens&#x27; Truce</title>
+<meta name="description" content="One queen in every row, column and colored region, and no two may touch. Every board has exactly one answer.">
+<meta property="og:title" content="Queens&#x27; Truce">
+<meta property="og:description" content="One queen in every row, column and colored region, and no two may touch. Every board has exactly one answer.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/queens-truce/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/queens-truce/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7C3AED">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="g" aria-label="Board"></main><section><h1>Queens’ Truce</h1><p style="max-width:40ch">Place one queen in each row, each column and each color. Queens may share a diagonal but never stand next to each other.</p><div class="b"><select id="z" aria-label="Board size"></select><button id="n">New board</button><button id="u">Undo</button><button id="h">Hint</button><button id="c">Clear</button></div><div id="t"></div><p id="m" aria-live="polite"></p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
